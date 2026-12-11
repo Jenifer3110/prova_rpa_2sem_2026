@@ -1,0 +1,11 @@
+﻿requests
+beautifulsoup4
+selenium
+python-dotenv
+pandas
+openpyxl
+pypdf
+aiohttp
+pyautogui
+pillow
+pytest
